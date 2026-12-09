@@ -1,20 +1,20 @@
 {
-  "name": "pytest_asyncio",
-  "package": "pytest-asyncio",
-  "version": "1.0.0",
-  "title": "مكتبة pytest_asyncio — مكتبة pytest_asyncio للغة APL للغة APL",
-  "description": "مكتبة pytest_asyncio للغة APL. كلمات عربية للغة APL تلف حزمة pytest_asyncio.",
-  "entry": "pytest_asyncio_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pytest-asyncio"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pytest_asyncio"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pytest_asyncio"
+ "name": "pytest_asyncio",
+ "package": "pytest-asyncio",
+ "version": "1.0.0",
+ "title": "مكتبة pytest_asyncio للغة APL",
+ "description": "مكتبة pytest_asyncio للغة APL. كلمات عربية للغة APL تلف حزمة pytest_asyncio.",
+ "entry": "pytest_asyncio_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pytest-asyncio"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pytest_asyncio"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pytest_asyncio"
 }
